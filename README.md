@@ -1,3 +1,27 @@
+# validation-app-practice
+
+## 概要
+COACHTECH 教材 Tutorial 9-6「バリデーション ハンズオン演習」で作成した成果物です。
+ユーザー登録画面です。登録に不備があるとエラーが出ます。
+
+## 使用技術
+- PHP 8.2
+- Laravel 10.0
+- FormRequest / バリデーションルール
+
+## 学んだこと
+- フォームリクエストファイルの作成について
+- バリデーションの設定方法について
+- 
+
+## 動作確認
+http://localhost/registerにアクセスして動作確認しました。
+
+
+
+
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
